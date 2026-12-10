@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "com.fluidisland.app"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.fluidisland.app"
         minSdk = 29
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 2
         versionName = "2.0.0-oneui9-a54"
 
